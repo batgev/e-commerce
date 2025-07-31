@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registeration Page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="assets/css/register-styles.css">
+
+    </head>
+    <body>
+        <form action="register.php" class="form-control" method="post">
+            <h2>Create An Account</h2>
+            <p>
+                <input type="text" placeholder="FullName" required minlength="3" name="FullName">
+            </p>
+            <p>
+                <input type="email" name="email" placeholder="Email" required>
+            </p>
+            <p>
+                <input type="password" placeholder="Password" name="password">
+            </p>
+            <p>
+                <input type="tel" name="phone" id="phone" placeholder="+233 XXX XXX XXX" >
+            </p>
+            <p>
+                <input type="text" placeholder="Address" required name="address">
+            </p>
+            <p>
+                <input type="text" placeholder="Zip Code" name="zipCode">
+            </p>
+            <button type="submit">Register</button>
+            <hr>
+            <p>Alredy have an Account?,<a href="login.html">Login</a></p>
+        </form>
+    </body>
+</html>

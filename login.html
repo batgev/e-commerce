@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login Form</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="assets/css/login-styles.css">
+    </head>
+    <body>
+        <form action="login.php" class="form-control" method="post">
+            <h2>Welcome back,Login</h2>
+            <input type="email" placeholder="Email" required name="email" class="input">
+            <p>
+                <input type="password" placeholder="Password" min="8" required name="password" class="input">
+            </p>
+            <p><input type="checkbox" class="remember" name="remember">Remember me</p>
+            <button type="submit">Login</button>
+            <hr>
+            <p>Don't have an Account?,<a href="register.html">Signup here</a></p>
+        </form>
+
+    </body>
+</html>

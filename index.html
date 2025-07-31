@@ -1,0 +1,533 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Gee_Tech Electricals</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <style>
+            .hidden-on-scroll{
+                opacity: 0;
+                transform: translateY(30px);
+                transition: all 0.6s ease-out;
+            }
+            .show{
+            opacity: 1;
+            transform: translateY(0);
+            }
+        </style>
+    </head>
+    <body>
+      <header class="header-group">  
+         <nav>
+            <a href="">Home</a>
+            <a href="#" onclick="showMessage(); return false;">Products</a>
+            <a href="#" onclick="showMessage(); return false;">Category</a>
+            <a href="#" onclick="showMessage(); return false;">Cart</a>
+            <a href="#" onclick="showAbout(); return false;">About Us</a>
+        </nav> 
+         <h1>Welcome to Gee_Tech Electricals</h1>
+        <p>Your one-stop solution for all electrical needs.</p> 
+           
+      </header>  
+      <main>
+        <h2 style="text-align:center;
+        margin:1rem">Products On Discount</h2>
+        <section class="product-group">
+            <div class="card hidden-on-scroll">
+                <img src="soldering-blue.avif" alt="soldering-iron">
+                <h2>Soldering Iron</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/headphones/headphone2.jpg" alt="soldering-iron">
+                <h2>Headphone</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--6%</span>
+                <img src="assets/screw-drivers/screwdiver6.jpg" alt="soldering-iron">
+                <h2>Screw Driver</h2>
+                <p>$5.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--2%</span>
+                <img src="assets/bulbs/bulb4.jpg" alt="soldering-iron">
+                <h2>10W bulb</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--15%</span>
+                <img src="assets/double-sockets/double-socket3.jpg" alt="Double-gang">
+                <h2>Double-gang Socket</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/standing-fans/standing-fan2.jpg" alt="standing-fan">
+                <h2>Standing Fan</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--90%</span>
+                <img src="assets/kettles/kettle5.jpg" alt="Kettle">
+                <h2>Electric Ketle</h2>
+                <p>$50.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--50%</span>
+                <img src="assets/screw-drivers/screwdriver4.jpg" alt="screw driver">
+                <h2>Screw Driver</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/earpods/earpod2.jpg" alt="earpods">
+                <h2>EarPods</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/headphones/eadphone9.jpg" alt="headphones">
+                <h2>HeadPhone</h2>
+                <p>$70.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/cables/cable2.jpg" alt="cable">
+                <h2>2mm cable</h2>
+                <p>$100.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/chargers/usb1.jpg" alt="usb">
+                <h2>USB</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <img src="assets/tapes/tape2.jpg" alt="tape">
+                <h2>Tape</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/kettles/kettle1.jpg" alt="Electric Kettle">
+                <h2>Electric Kettle</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--6%</span>
+                <img src="assets/screw-drivers/srewdricver1.jpg" alt="soldering-iron">
+                <h2>Screw Driver</h2>
+                <p>$5.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--2%</span>
+                <img src="assets/bulbs/bulb1.avif" alt="bulb">
+                <h2>10W bulb</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--15%</span>
+                <img src="assets/extension-cords/extension 4.jpg" alt="extension-cord">
+                <h2>Extension Cord</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/standing-fans/standing-farm1.jpg" alt="standing-fan">
+                <h2>Standing Fan</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--90%</span>
+                <img src="assets/switches/switch1.jpg" alt="switch">
+                <h2>Breaker</h2>
+                <p>$50.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--50%</span>
+                <img src="assets/screw-drivers/screwdriver7.jpg" alt="screw driver">
+                <h2>Screw Driver</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/headphones/headphone4.jpg" alt="earpods">
+                <h2>HeadPhones</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/headphones/headphone6.jpg" alt="headphones">
+                <h2>HeadPhones</h2>
+                <p>$70.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/cables/cable1.jpg" alt="cable">
+                <h2>2mm cable</h2>
+                <p>$100.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/sockets/socket3.jpg" alt="socket">
+                <h2>Socket</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/chargers/usb3.jpg" alt="charger">
+                <h2>USB Cable</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/earpods/earpod5.jpg" alt="earpods">
+                <h2>EarPods</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--6%</span>
+                <img src="assets/earphones/earphone3.png" alt="soldering-iron">
+                <h2>Ear Phones</h2>
+                <p>$5.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--2%</span>
+                <img src="assets/bulbs/bulb5.jpg" alt="soldering-iron">
+                <h2>15W bulb</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--15%</span>
+                <img src="assets/switches/switch5.jpg" alt="switch">
+                <h2>Switch</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/tapes/tape4.jpg" alt="tape">
+                <h2>Insulation Tape</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--10%</span>
+                <img src="assets/plugs/plug1.jpg" alt="plug">
+                <h2>plug</h2>
+                <p>$5.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--50%</span>
+                <img src="assets/ceiling-fans/fan3.jpg" alt="ceiling fan">
+                <h2>Ceiling Fan</h2>
+                <p>$115.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/chargers/usb2.jpg" alt="usb">
+                <h2>USB Cable</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/chargers/usb7.jpg" alt="usb">
+                <h2>USB Cable</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/chargers/usb6.jpg" alt="usb">
+                <h2>USB Cable</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/chargers/usb8.jpg" alt="usb">
+                <h2>USB</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/sockets/multi-socket2.jpg" alt="socket">
+                <h2>Multi Socket</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/sockets/socket6.jpg" alt="socket">
+                <h2>Multi Socket</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--6%</span>
+                <img src="assets/bulbs/bulb7.jpg" alt="lights">
+                <h2>Christmas Light</h2>
+                <p>$2.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--2%</span>
+                <img src="assets/standing-fans/standing-fan3.jpg" alt="standing-fan">
+                <h2>Standing Fan</h2>
+                <p>$85.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--15%</span>
+                <img src="assets/headphones/headphone11.jpg" alt="HeadPhone">
+                <h2>HeadPhone</h2>
+                <p>$35.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/extension-cords/extension1.jpg" alt="extension">
+                <h2>HeavyWeight Extension</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--90%</span>
+                <img src="assets/kettles/kettle5.jpg" alt="Kettle">
+                <h2>Electric Ketle</h2>
+                <p>$50.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--50%</span>
+                <img src="assets/screw-drivers/screwdriver5.jpg" alt="screw driver">
+                <h2>Screw Driver</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/earpods/earpod4.jpg" alt="earpods">
+                <h2>EarPods</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/headphones/headphone10.jpg" alt="headphones">
+                <h2>HeadPhone</h2>
+                <p>$70.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/cables/cable1.jpg" alt="cable">
+                <h2>2mm cable</h2>
+                <p>$100.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/chargers/usb4.jpg" alt="usb">
+                <h2>USB</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/double-sockets/double-socket4.jpg" alt="socket">
+                <h2>Double Socket</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/headphones/headphone3.jpg" alt="headphone">
+                <h2>Headphone</h2>
+                <p>$25.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--6%</span>
+                <img src="assets/screw-drivers/screwdriver13.jpg" alt="screw">
+                <h2>Screw Driver</h2>
+                <p>$5.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--2%</span>
+                <img src="assets/bulbs/bulb2.avif" alt="soldering-iron">
+                <h2>10W bulb</h2>
+                <p>$15.00</p>
+                <button>Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--15%</span>
+                <img src="assets/double-sockets/double-socket5.jpg" alt="Double-gang">
+                <h2>Double-gang Socket</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--20%</span>
+                <img src="assets/ceiling-fans/fan5.jpg" alt="ceiling-fan">
+                <h2>Ceiling Fan</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--90%</span>
+                <img src="assets/kettles/kettle5.jpg" alt="Kettle">
+                <h2>Electric Ketle</h2>
+                <p>$50.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--50%</span>
+                <img src="assets/screw-drivers/screwdriver8.jpg" alt="screw driver">
+                <h2>Screw Driver</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/earpods/earpod6.jpg" alt="earpods">
+                <h2>EarPods</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--1%</span>
+                <img src="assets/headphones/headphone12.jpg" alt="headphones">
+                <h2>HeadPhone</h2>
+                <p>$70.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/cables/cable2.jpg" alt="cable">
+                <h2>2mm cable</h2>
+                <p>$100.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+            <div class="card hidden-on-scroll">
+                <span class="discount">--5%</span>
+                <img src="assets/chargers/usb5.jpg" alt="usb">
+                <h2>USB</h2>
+                <p>$15.00</p>
+                <button onclick="showMessage();">Add To cart</button>
+            </div>
+        </section>
+        <div class="msg-box" id="messageBox">
+            <img src="close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="close-icon" onclick="closeMessage();">
+            <p id="msg-text">Login  to view Cart or Signup for new users.</p>
+            <hr>
+            <a href="login.html"><button>Login</button></a>
+            <a href="signup.html"><button>Signup</button></a>
+        </div>
+        <div class="about-section" id="aboutSection">
+            <img src="close_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="close-icon" onclick="closeMessage();">
+            <h2 style="color:rgb(42, 89, 145)">Welcome to Gee_Tech Electricals</h2>
+            <hr>
+            <p>We deal in all types of home electricals, ranging from bulbs,fans,kettles, frigedes, televisions, ACs,screw-drivers,blenders and anything electric.</p>
+            <hr>
+            <strong><p>We provide a wide range of electrical quality  products at affordable prices.</p></strong>
+            <hr>
+            <p>Our customer care will leave you surprised</p>
+            <p>We are located at Tamale, on the Tamale-Bolga High way near Bawarh Barracks.</p>
+            <hr>
+            <p>For information and orders; you can call us or whatsApp us on + 233598778437</p>
+        </div>
+      </main>
+      <footer>
+        <div>
+
+        <h5>Gee_Tech Electricals &copy;  All rights reserved.</h5>
+          <img src="icons8-facebook-50.png" alt="" width="30" height="25">
+        <img src="icons8-telegram-app-50.png" alt="" width="30" height="25">
+        </div>
+        <div>
+            <address>
+                <h5>Contact</h5>
+                P.O. Box 45, Tamale<br>
+                Upper East Region, Ghana<br>
+                Phone: +233 54 123 4567
+         </address>
+        </div>
+
+        <div>
+            <h5>Quick Links</h5>
+            <ul>
+            <li><a href="#" >Home</a></li>
+             <li><a href="#" >About</a></li>
+             <li><a href="login.html" >Login</a></li>
+             <li><a href="register.html">Signup</a></li>
+            </ul>
+        </div>
+        
+       
+      </footer>
+      <script>
+        const observer = new IntersectionObserver(entries =>{
+            entries.forEach(entry =>{
+                if(entry.isIntersecting){
+                    entry.target.classList.add('show');
+                }else{
+                    entry.target.classList.remove('show');
+                }
+            });
+        });
+        document.querySelectorAll('.hidden-on-scroll').forEach(el =>{
+            observer.observe(el);
+        });
+
+        function showMessage(){
+            document.getElementById('messageBox').style.display ="block";
+            
+        }
+        
+        function closeMessage(){
+            document.getElementById('aboutSection').style.display = "none";
+            document.getElementById('messageBox').style.display = "none";
+        }
+        function showAbout(){
+            document.getElementById('aboutSection').style.display = "block";
+        }
+      </script>
+    </body>
+</html>
